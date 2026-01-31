@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Print Random Numbers</title>
+</head>
+<body>
+
+    <h2>Random Numbers</h2>
+    <p id="output"></p>
+    <script>
+            let count = 1;
+            let result = "";
+            while (count <= 10) {
+                let randomNumber = Math.floor(Math.random() * 100) + 1;
+                result += "Random Number " + count + ": " + randomNumber + "<br>";
+                count++;
+            }
+            document.getElementById("output").innerHTML = result;
+    </script>
+</body>
+</html>
+
